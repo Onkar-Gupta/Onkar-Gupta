@@ -2,7 +2,7 @@ import sys,numpy as np,cv2
 from PIL import Image,ImageDraw,ImageFont
 cv2.setNumThreads(1)
 MODE=sys.argv[1];NF=150;FPS=15
-FD='/home/claude/v2/fonts/'
+FD='./fonts/'
 CREAM=(160,217,244);ORA=(44,121,200);LORA=(72,148,222);NB=(6,11,17);MUT=(132,163,185);LINE=(35,57,77);SOFT=(195,215,227)
 if MODE=='desktop':
     W,H=1254,660;U=1.5;S=1254/1280;TY=-28;GAP=190;NAMEM=34

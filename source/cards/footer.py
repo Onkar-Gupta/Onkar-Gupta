@@ -5,7 +5,7 @@ MIRROR=True
 T0,T1=10.4,12.0
 cache='b1seg2.npy'
 if not os.path.exists(cache):
-    raw=subprocess.run(['ffmpeg','-v','error','-ss',str(T0-0.05),'-t',str(T1-T0+0.2),'-i','/home/claude/src/portfolio/media/film-b1.mp4','-f','rawvideo','-pix_fmt','bgr24','-'],capture_output=True).stdout
+    raw=subprocess.run(['ffmpeg','-v','error','-ss',str(T0-0.05),'-t',str(T1-T0+0.2),'-i','../portfolio/media/film-b1.mp4','-f','rawvideo','-pix_fmt','bgr24','-'],capture_output=True).stdout
     arr=np.frombuffer(raw,np.uint8).reshape(-1,720,1280,3); np.save(cache,arr)
 SEG=np.load(cache); print(SEG.shape)
 OFF=0.05  # seg index 0 is at T0-0.05

@@ -1,7 +1,7 @@
 from lib import *
 import sys, glob
 which=sys.argv[1]; mode=sys.argv[2]; q=int(sys.argv[3]) if len(sys.argv)>3 else 60
-fr=sorted(glob.glob('/home/claude/src/ppe-compliance-detection/docs/replay/frames/*.webp'))
+fr=sorted(glob.glob('../ppe-compliance-detection/docs/replay/frames/*.webp'))
 SRC=[np.asarray(Image.open(f).convert('RGB'))[:,:,::-1].copy() for f in fr]
 M=len(SRC); N=6; FPS=12; NF=M-N; T=NF/FPS
 SENT="The training data mattered far more than the choice of YOLO version."
