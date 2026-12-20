@@ -1,5 +1,5 @@
 import os
-os.makedirs('/home/claude/v2/Onkar-Gupta',exist_ok=True)
+os.makedirs('./Onkar-Gupta',exist_ok=True)
 R='https://github.com/Onkar-Gupta/'; A='assets/'
 RM='(prefers-reduced-motion: reduce)'; M='(max-width: 900px)'
 def pic(n,alt,mob=None,still=True,ext='webp',w=None):
@@ -67,4 +67,4 @@ Compared three machine learning models for predicting heart failure on a public 
 <p align="center"><sub>The boxes, scores and pose points in the top film are real output from YOLOX and MediaPipe, lightly smoothed. YOLOX says "person"; "engineer" is my edit. Project footage: Mixkit and Pexels.</sub></p>
 '''
 i=md.index('PPE compliance detection, MSc');i=md.rindex('<p align',0,i);j=md.index('**Try them');md=md[:i]+md[i:j].replace('<img ','<img vspace="3" ')+md[j:]
-open('/home/claude/v2/Onkar-Gupta/README.md','w').write(md)
+open('./Onkar-Gupta/README.md','w').write(md)

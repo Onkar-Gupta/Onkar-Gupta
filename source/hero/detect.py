@@ -1,8 +1,8 @@
 import sys;sys.path.insert(0,'..')
 import cv2,numpy as np,mediapipe as mp,onnxruntime as ort,os,time
-os.chdir('/home/claude/v2/work')
+os.chdir('./work')
 exec(open('probe.py').read().split("cap=cv2")[0])
-os.chdir('/home/claude/v2/work/hero')
+os.chdir('./work/hero')
 F=np.load('frames.npy')
 P=np.round(np.arange(150)*3.2).astype(int).tolist()+[0]
 out={'idx':[],'box':[],'score':[],'lm':[],'vis':[],'has':[],'mask':[]}

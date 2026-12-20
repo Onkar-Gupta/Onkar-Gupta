@@ -1,5 +1,5 @@
 import uharfbuzz as hb, html
-FD='/home/claude/v2/fonts/'; OUT='/home/claude/v2/assets/'
+FD='./fonts/'; OUT='./assets/'
 F={n:hb.Font(hb.Face(hb.Blob.from_file_path(FD+f'{n}.ttf'))) for n in('s4','s6','s7','m4','m5')}
 def shape(t,f):
     b=hb.Buffer();b.add_str(t);b.guess_segment_properties();hb.shape(F[f],b,{'kern':True,'liga':False});return b

@@ -3,7 +3,7 @@ import sys, glob, math
 card=Card(416,290); W,H=card.w,card.h; PH=336
 base=small_card_static(card,'Recommendation engine','0.296','NDCG@10 on MovieLens, against 0.225 for the SVD baseline')
 base=np.asarray(base)[:,:,::-1].copy()
-fs=sorted(glob.glob('/home/claude/src/recommendation-engine/rec_engine/static/genres/*.png'))
+fs=sorted(glob.glob('../recommendation-engine/rec_engine/static/genres/*.png'))
 TW,TH=240,260   # pitch
 def tile(f):
     im=np.asarray(Image.open(f).convert('RGB').resize((219,240),Image.LANCZOS))[:,:,::-1].copy()

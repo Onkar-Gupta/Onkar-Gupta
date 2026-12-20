@@ -3,7 +3,7 @@ from PIL import Image
 def sheet(names,out,k=3,W=700):
     rows=[]
     for n in names:
-        im=Image.open(f'/home/claude/v2/assets/{n}.webp');N=getattr(im,'n_frames',1);R=[]
+        im=Image.open(f'./assets/{n}.webp');N=getattr(im,'n_frames',1);R=[]
         d=0
         for j in range(N): im.seek(j);d+=im.info.get('duration',0)
         for i in range(k):

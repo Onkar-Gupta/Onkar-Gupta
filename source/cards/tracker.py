@@ -3,7 +3,7 @@ import sys
 card=Card(416,290); W,H=card.w,card.h; PH=336
 base=small_card_static(card,'Object tracking counter','19 fps','on a laptop CPU, checked against 146 true crossings')
 base=np.asarray(base)[:,:,::-1].copy()  # BGR
-g=Image.open('/home/claude/src/object-tracking-counter/docs/demo.gif')
+g=Image.open('../object-tracking-counter/docs/demo.gif')
 src=[]
 for i in range(g.n_frames):
     g.seek(i); src.append(np.asarray(g.convert('RGB'))[:,:,::-1].copy())

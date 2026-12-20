@@ -2,7 +2,7 @@ import sys
 from playwright.sync_api import sync_playwright
 from PIL import Image
 name,w,h=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]); times=[float(t) for t in sys.argv[4:]]
-A='/home/claude/v2/assets/'
+A='./assets/'
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
     pg=b.new_page(viewport={'width':w,'height':h},device_scale_factor=2)
